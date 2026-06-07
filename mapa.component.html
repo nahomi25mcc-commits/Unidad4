@@ -1,0 +1,22 @@
+<mgl-map
+ [style]="'mapbox://styles/mapbox/streets-v9'"
+ [zoom]="[10]"
+ [center]="[-87.2068,14.0818]">
+
+ <mgl-marker
+   [lngLat]="[-87.2068,14.0818]">
+
+   <button
+    (click)="mostrarMensaje()">
+
+      📍
+
+   </button>
+
+ </mgl-marker>
+
+</mgl-map>
+
+<p *ngIf="mensajeVisible">
+  Bienvenido a Tegucigalpa
+</p>
